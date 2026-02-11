@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: fastapi-app
-        image: hamedmirnabi/fastapi-prometheus:latest
+        image: hamedmirnabi/helloworld:version1
         ports:
         - containerPort: 8000
           name: web
